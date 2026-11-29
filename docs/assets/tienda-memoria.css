@@ -1,0 +1,30 @@
+.memory-shop {
+  max-width: 850px;
+}
+
+.memory-shop .page-heading h1 {
+  max-width: 24ch;
+  font-size: clamp(1.85rem, 5.5vw, 3.8rem);
+  line-height: 1.08;
+  letter-spacing: -.04em;
+}
+
+.memory-terminal {
+  margin-top: clamp(1.75rem, 5vw, 3rem);
+  padding: clamp(1.25rem, 4vw, 2.25rem);
+  border-left: 4px solid #d46f61;
+  background: #15272e;
+  color: #f3efea;
+}
+
+.memory-terminal h2 {
+  margin-bottom: .75rem;
+  color: #ffc0ac;
+  font: 700 clamp(.9rem, 2.8vw, 1.1rem)/1.35 ui-monospace, Consolas, monospace;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.memory-terminal p {
+  max-width: 58ch;
+}
